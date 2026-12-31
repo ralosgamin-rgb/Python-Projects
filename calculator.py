@@ -1,3 +1,3 @@
-x = int(input("First number: "))
-y = int(input("Second number: "))
-print("The answer is", x+y)
+x = float(input("First number: "))
+y = float(input("Second number: "))
+print(f"{x/y:,}")
